@@ -1,0 +1,20 @@
+shop
+user
+item - name, isWeighted, cost
+
+map = inventory - apple x 5,mango x 2,grapes x 0
+cart = apple x 2
+user/shop
+cart   menu
+add     -quantity
+remove  +quantity
+        modify
+    
+show
+apple/mango
+5 - stock upto "x" no
+
+show
+add
+orange true 5 20
+
